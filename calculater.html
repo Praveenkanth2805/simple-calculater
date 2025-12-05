@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculater</title>
+</head>
+<body>
+    <div class="container">
+        <div class="calculater">
+            <form>
+                <div class="res">
+                    <input type="text" name="result" placeholder="0">
+                </div>
+                <div class="btns">
+                    <input type="button" value="ac" onclick="result.value=''" >
+                    <input type="button" value="del"onclick="result.value = result.value.toString().slice(0,-1)">
+                    <input type="button" value="%"onclick="result.value+='%'">
+                    <input type="button" value="/"onclick="result.value+='/'">
+                </div>
+                <div class="btns">
+                    <input type="button" value="7" onclick="result.value+='7'">
+                    <input type="button" value="8" onclick="result.value+='8'">
+                    <input type="button" value="9" onclick="result.value+='9'">
+                    <input type="button" value="*" onclick="result.value+='*'">
+                </div>
+                <div class="btns">
+                    <input type="button" value="4" onclick="result.value+='4'">
+                    <input type="button" value="5" onclick="result.value+='5'">
+                    <input type="button" value="6" onclick="result.value+='6'">
+                    <input type="button" value="-" onclick="result.value+='-'">
+                </div>
+                <div class="btns">
+                    <input type="button" value="1" onclick="result.value+='1'">
+                    <input type="button" value="2" onclick="result.value+='2'">
+                    <input type="button" value="3" onclick="result.value+='3'">
+                    <input type="button" value="+" onclick="result.value+='+'">
+                </div>
+                <div class="btns">
+                    <input type="button" value="0" onclick="result.value+='0'">
+                    <input type="button" value="00" onclick="result.value+='00'">
+                    <input type="button" value="." onclick="result.value+='.'">
+                    <input type="button" value="=" onclick="result.value=eval(result.value)">
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        display: flex;
+        height:100vh;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+    .calculater{
+        background: rgb(15, 6, 97);
+        padding: 20px;
+        border-radius: 10px;
+        
+    }
+    .calculater form input{
+        border: 0;
+        width: 60px;
+        height: 60px;
+        font-size: large;
+        border-radius: 10px;
+        margin: 10px;
+        cursor: pointer;
+    }
+    form .res{
+        display: flex;
+        justify-content: flex-end;
+        margin: 20px 0;
+    }
+    form .res input{ 
+        flex: 1;
+        font-size: 30px;
+        box-shadow: none;
+        text-align: end;
+    }
+</style>
